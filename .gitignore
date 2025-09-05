@@ -1,3 +1,4 @@
+# Unity
 [Ll]ibrary/
 [Tt]emp/
 [Oo]bj/
@@ -5,25 +6,26 @@
 [Bb]uilds/
 [Ll]ogs/
 [Mm]emoryCaptures/
-*.csproj
-*.unityproj
-*.sln
-*.suo
-*.tmp
-*.user
-*.userprefs
-*.pidb
-*.booproj
-*.svd
-*.pdb
-*.mdb
-*.opendb
-*.VC.db
-*.DS_Store
+UserSettings/Layouts/
+
+# OS / IDE
 .DS_Store
-.vscode/
+*.swp
+*.tmp
+.vs/
 .idea/
-*.apk
-*.exe
-*.dll
-*.zip
+*.csproj
+*.sln
+*.user
+*.pidb
+
+# Crash / cache
+*.stackdump
+
+# Unity cache
+/AssetStore-5.x/
+
+# Keep these in git
+!Assets/
+!Packages/
+!ProjectSettings/
