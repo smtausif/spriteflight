@@ -1,4 +1,4 @@
-# Unity
+# Unity generated
 [Ll]ibrary/
 [Tt]emp/
 [Oo]bj/
@@ -7,25 +7,18 @@
 [Ll]ogs/
 [Mm]emoryCaptures/
 UserSettings/Layouts/
+WindowsBuild/
+SpriteFlight_BurstDebugInformation_DoNotShip/
+*.app
 
 # OS / IDE
 .DS_Store
-*.swp
-*.tmp
 .vs/
 .idea/
-*.csproj
 *.sln
-*.user
-*.pidb
+*.csproj
 
-# Crash / cache
-*.stackdump
-
-# Unity cache
-/AssetStore-5.x/
-
-# Keep these in git
+# Keep these
 !Assets/
 !Packages/
 !ProjectSettings/
